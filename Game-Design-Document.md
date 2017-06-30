@@ -37,11 +37,11 @@ Basically a very large open topped container. The player will only see the cente
 ### Technical
 
 #### Scenes
-Main Menu
-Main Game 
-Shop
-Settings
-Lose/Game Over Screen/Restart Screen
+ * Main Menu
+ * Main Game 
+ * Shop
+ * Settings
+ * Lose/Game Over Screen/Restart Screen
 
 #### Controls/Input
 tap controls to navigate the menus and drag and drop functionality to create the platforms
