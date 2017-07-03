@@ -28,7 +28,7 @@ To juggle/maintain an increasing number of balls on screen using trampoline like
 Dragging and dropping to create platforms of varying size. The larger the platform, the less force will be applied to a ball landing on it. In addition, platforms will also despawn after a pre-determined amount of time. Only one platform will be allowed on the screen at a given time
 
 #### Level Design
-Basically a very large open topped container. The player will only see the center which will be presented as an empty space with two walls
+A very large open topped container. players will only see the center which will be presented as an empty space with two walls
 
 [Back to top ^](#)
 
