@@ -64,24 +64,26 @@ tap controls to navigate the menus and drag and drop functionality to create the
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+* figure out addable features within the allotted amount of time
+* re-evaluate the design of the game and the mechanics to ensure that everything works properly 
+*
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* work on lose screen and restarting the scene
 
 #### Week 3
-* [goals for the week]
+* work on currency assets and implementing currency using user defaults
 
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
+* work on shop and customization features
 
 #### Week 5
-_starting the polish_
-* [goals for the week]
+
+* work on design of menus and assets to make the game aesthetically pleasing
 
 #### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+
+* finish the polishhhhhh
 
 [Back to top ^](#)
