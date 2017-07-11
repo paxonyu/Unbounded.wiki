@@ -87,6 +87,7 @@ _finishing a playable build_
 * balance costs through user testing (2 hours)
 
 #### Week 4
+* Honestly this whole shop thing could take all week (many hours)
 * Design shop menu (2 hours)
 * Implementing the shop into code (2 hour)
 * Add customizability options (~2 hours)
