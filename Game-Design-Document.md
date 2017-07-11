@@ -77,6 +77,7 @@ _finishing a playable build_
 * design a working menu UI (2 hours)
 * Integrate Menu with main game scene and restart with transitions (2 hours)
 * Balance the physics (2 hours)
+* add accelerometer functionality (2 hours)
 
 #### Week 3
 * work on currency asset (2 hours)
