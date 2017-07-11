@@ -77,10 +77,15 @@ _finishing a playable build_
 * Design a moving camera animation to represent motion (2 hours)
 * design a working menu UI (2 hours)
 * Integrate Menu with main game scene and restart with transitions (2 hours)
+* Balance the physics (2 hours)
+
 #### Week 3
+* work on currency asset (2 hours)
 * work on currency spawning (2 hour)
 * work on currency storage (2 hour)
 * work on passing in multiple colors into the game scene, changing the color of trails and platforms (3 hours)
+* figure out transaction costs for customizations (1 hour)
+* balance costs through user testing (2 hours)
 
 #### Week 4
 * Design shop menu (2 hours)
@@ -99,6 +104,7 @@ _finishing a playable build_
 
 * Bug fixing (????? hours)
 * GAME FEELLL (??? hours)
+* game balance via user testing (many hours)
 
 
 [Back to top ^](#)
