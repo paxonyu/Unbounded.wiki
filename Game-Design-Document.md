@@ -66,10 +66,10 @@ tap controls to navigate the menus and drag and drop functionality to create the
 _planing your game_
 * figure out addable features within the allotted amount of time (1 hour)
 * work on game design document (2 hours)
-* re-evaluate the design of the game and the mechanics to ensure that everything works properly 
-* review what I currently have and make iterations
-* comment the code that I currently have
-* make some basic prototyping for menus
+* re-evaluate the design of the game and the mechanics to ensure that everything works properly (1 hour)
+* review what I currently have and make iterations (1 hour)
+* comment the code that I currently have (2 hour)
+* make some basic prototyping for menus (2 hour)
 
 #### Week 2
 _finishing a playable build_
@@ -78,17 +78,27 @@ _finishing a playable build_
 * design a working menu UI (2 hours)
 * Integrate Menu with main game scene and restart with transitions (2 hours)
 #### Week 3
-* work on currency assets and implementing currency using user defaults maybe keychain?
+* work on currency spawning (2 hour)
+* work on currency storage (2 hour)
+* work on passing in multiple colors into the game scene, changing the color of trails and platforms (3 hours)
 
 #### Week 4
-* work on shop and customization features
+* Design shop menu (2 hours)
+* Implementing the shop into code (2 hour)
+* Add customizability options (~2 hours)
+
 
 #### Week 5
 
-* work on design of menus and assets to make the game aesthetically pleasing
+* research ad implementation (2 hour)
+* design ad implementation into app (2 hour)
+* implementing ads (2 hours)
+* polishing the ad feel (1 hour)
 
 #### Week 6
 
-* finish the polishhhhhh
+* Bug fixing (????? hours)
+* GAME FEELLL (??? hours)
+
 
 [Back to top ^](#)
