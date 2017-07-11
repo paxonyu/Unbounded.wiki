@@ -15,7 +15,6 @@ Welcome to the Unbounded wiki!
     * [Week 3](#week-3)
     * [Week 4](#week-4)
     * [Week 5](#week-5)
-    * [Week 6](#week-6)
 
 ---
 
@@ -99,12 +98,11 @@ _finishing a playable build_
 * design ad implementation into app (2 hour)
 * implementing ads (2 hours)
 * polishing the ad feel (1 hour)
-
-#### Week 6
-
+* designing personal logo
 * Bug fixing (????? hours)
 * GAME FEELLL (??? hours)
 * game balance via user testing (many hours)
+
 
 
 [Back to top ^](#)
