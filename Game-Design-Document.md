@@ -64,16 +64,21 @@ tap controls to navigate the menus and drag and drop functionality to create the
 
 #### Week 1
 _planing your game_
-* figure out addable features within the allotted amount of time
+* figure out addable features within the allotted amount of time (1 hour)
+* work on game design document (2 hours)
 * re-evaluate the design of the game and the mechanics to ensure that everything works properly 
-*
+* review what I currently have and make iterations
+* comment the code that I currently have
+* make some basic prototyping for menus
 
 #### Week 2
 _finishing a playable build_
-* work on lose screen and restarting the scene
-
+* work on moving camera to main menu screen (1 hour)
+* Design a moving camera animation to represent motion (2 hours)
+* design a working menu UI (2 hours)
+* Integrate Menu with main game scene and restart with transitions (2 hours)
 #### Week 3
-* work on currency assets and implementing currency using user defaults
+* work on currency assets and implementing currency using user defaults maybe keychain?
 
 #### Week 4
 * work on shop and customization features
