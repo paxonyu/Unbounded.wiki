@@ -68,24 +68,23 @@ _planing your game_
 * re-evaluate the design of the game and the mechanics to ensure that everything works properly (1 hour)
 * review what I currently have and make iterations (1 hour)
 * comment the code that I currently have (2 hour)
-* make some basic prototyping for menus (2 hour)
+* make some basic prototyping for menus (1 hour)
 
 #### Week 2
 _finishing a playable build_
-* work on moving camera to main menu screen (1 hour)
-* Design a moving camera animation to represent motion (2 hours)
-* design a working menu UI (2 hours)
-* Integrate Menu with main game scene and restart with transitions (2 hours)
-* Balance the physics (2 hours)
-* add accelerometer functionality (2 hours)
-
-#### Week 3
 * work on currency asset (2 hours)
 * work on currency spawning (2 hour)
 * work on currency storage (2 hour)
 * work on passing in multiple colors into the game scene, changing the color of trails and platforms (3 hours)
 * figure out transaction costs for customizations (1 hour)
 * balance costs through user testing (2 hours)
+
+#### Week 3
+* multiplayerrrrr/ Design the concept (2 hours)
+* implement multiplayer in code (2 hours)
+* link multiplayer and maybe currency (1 hour)
+* integrate game center and online highscore (2 hours)
+*
 
 #### Week 4
 * Honestly this whole shop thing could take all week (many hours)
