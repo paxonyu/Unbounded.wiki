@@ -81,7 +81,10 @@ _finishing a playable build_
 
 #### Week 3
 * multiplayerrrrr/ Design the concept (2 hours)
-* implement multiplayer in code (2 hours)
+* implement multi touch controls (1 hour)
+* implement multiplayer in code (4+ hours)
+      * implement the logic of the platforms and ball contact (2 hours)
+      * implement the balancing and scoring system (2 hours)
 * link multiplayer and maybe currency (1 hour)
 * integrate game center and online highscore (2 hours)
 *
